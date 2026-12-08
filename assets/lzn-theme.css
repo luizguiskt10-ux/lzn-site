@@ -1,0 +1,9 @@
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes lzang{to{--ang:360deg}}
+@keyframes lzbg{to{background-position:300% 0}}
+@keyframes lzglw{0%,100%{box-shadow:0 10px 36px -12px rgba(43,127,255,.6)}50%{box-shadow:0 0 0 5px rgba(52,217,166,.12),0 14px 50px -10px rgba(52,217,166,.6)}}
+a[style*="background:#F4F4F2"][style*="border-radius:999px"],button[style*="background:#F4F4F2"][style*="border-radius:999px"]{background:linear-gradient(100deg,#2b7fff,#33c3e0,#34d9a6,#a6f5dc,#33c3e0,#2b7fff)!important;background-size:300% 100%!important;color:#0a0a0b!important;font-weight:700!important;animation:lzbg 6s linear infinite,lzglw 2.8s ease-in-out infinite;transition:transform .25s}
+a[style*="background:#F4F4F2"][style*="border-radius:999px"]:hover{transform:translateY(-2px) scale(1.03)}
+::selection{background:#33c3e0;color:#0a0a0b}
+img{transition:filter .6s}
+@media (prefers-reduced-motion:reduce){a[style*="background:#F4F4F2"]{animation:none!important}}
